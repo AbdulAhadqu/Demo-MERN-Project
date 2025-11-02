@@ -4,7 +4,7 @@ const logger = require('../utils/logger');
 
 const protect = async (req, res, next) => {
   let token;
-
+  console.log ("Hi this is req.headers.authorization", req.headers.authorization)
   // Check for token in headers
   if (req.headers.authorization && req.headers.authorization.startsWith('Bearer')) {
     token = req.headers.authorization.split(' ')[1];

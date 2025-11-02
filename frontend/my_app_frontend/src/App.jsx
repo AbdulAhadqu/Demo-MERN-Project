@@ -7,6 +7,7 @@ import { Modal } from "./components/ui/Modal"
 import { Card, CardHeader, CardTitle, CardContent } from "./components/ui/Card"
 import { Section } from "./components/ui/Section"
 import { useToggle } from "./hooks/useToggle"
+import RingbaRTBFetcher from "./components/ui/ApiForm"
 
 function App() {
   const [isModalOpen, { toggle: toggleModal }] = useToggle()
@@ -33,6 +34,8 @@ function App() {
                 <Button onClick={toggleModal} className="w-full">
                   Open Modal
                 </Button>
+                {/* <AxiosGetApiForm/> */}
+                {/* <RingbaRTBFetcher/> */}
               </CardContent>
             </Card>
           </Section>
